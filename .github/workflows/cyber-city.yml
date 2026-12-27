@@ -1,0 +1,59 @@
+name: Generate Samurai Cyber City
+
+on:
+  schedule:
+    - cron: '25 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cyber-city.yml'
+      - 'scripts/generate-city.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: samurai-cyber-city
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Checkout contribution snapshot for fallback
+        uses: actions/checkout@v4
+        with:
+          ref: output
+          path: .city-source
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate Cyber City
+        run: node scripts/generate-city.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+
+      - name: Publish city to main when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cyber-city.svg
+          if git diff --cached --quiet; then
+            echo "City unchanged"
+            exit 0
+          fi
+          git commit -m "chore: refresh Cyber City"
+          git pull --rebase origin main
+          git push origin HEAD:main

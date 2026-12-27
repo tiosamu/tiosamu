@@ -14,11 +14,21 @@
 
 ---
 
-### 💻 Samurai OS // Terminal
+### 💻 Samurai OS 4.0 // Terminal
 
 <div align="center">
 
 <img src="./assets/samurai-terminal.svg" width="850" alt="Samurai OS profile terminal" />
+
+</div>
+
+---
+
+### 🌃 Cyber City
+
+<div align="center">
+
+<img src="./assets/cyber-city.svg" width="850" alt="Animated cyberpunk city: foreground towers grow with active contribution days per week" />
 
 </div>
 
