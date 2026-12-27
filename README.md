@@ -34,17 +34,6 @@
 
 ---
 
-### 📊 GitHub Activity
-
-<div align="center">
-
-<img src="./assets/cache/stats.svg" height="165" alt="GitHub statistics" />
-<img src="./assets/cache/languages.svg" height="165" alt="Top languages" />
-
-</div>
-
----
-
 <div align="center">
 
 <img src="./assets/cache/mask.gif" height="200" alt="Masked hacker animation" />
