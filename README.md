@@ -38,7 +38,7 @@
 
 <div align="center">
 
-<img src="./assets/cache/tools.svg" alt="Python, C#, Unity, JavaScript, HTML, CSS, Git, Linux, Photoshop, After Effects, Blender, Figma and Arduino" width="360" />
+<img src="./assets/samurai-tech-stack.svg" width="850" alt="Languages &amp; Web: Python, C#, Kotlin, JavaScript, HTML, CSS, Node.js. Cloud &amp; DevOps: Supabase, PostgreSQL, Vercel, Hostinger, Git, GitHub, GitHub Actions. Game &amp; Desktop: Unity, TextMeshPro, .NET, WPF, 3D modeling. Mobile &amp; Maps: Android Studio, Android SDK, Android Auto, Capacitor, MapLibre. Security &amp; Hardware: Linux, Pentest, Arduino, ESP32, Bluetooth, OBD2. Design &amp; 3D: Photoshop, After Effects, Figma, 3ds Max, Blender" />
 
 </div>
 
