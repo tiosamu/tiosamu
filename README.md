@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/cache/intro.gif" height="230" alt="Samurai hacker intro" />
+<img src="./assets/cache/intro.gif" height="220" alt="Samurai hacker intro" />
 
-### Hello 👋, I'm Samurai
+# Samurai
 
-**Software Engineer · Developer · Technology Enthusiast · Brazil 🇧🇷**
+**Software Engineer · Creative Developer · Brazil 🇧🇷**
 
-🌱 Exploring cybersecurity, hardware, Arduino and creative development.
+Software, game development, cybersecurity &amp; hardware.
 
 *Ideas are not just flesh and blood. Ideas are bulletproof.*
 
@@ -18,7 +18,7 @@
 
 <div align="center">
 
-<img src="./assets/samurai-terminal.svg" width="850" alt="Samurai OS profile terminal" />
+<img src="./assets/samurai-terminal.svg" width="850" alt="Samurai OS 4.0 — animated Windows-style command prompt" />
 
 </div>
 
@@ -44,16 +44,6 @@
 
 ---
 
-<div align="center">
-
-<img src="./assets/cache/mask.gif" height="200" alt="Masked hacker animation" />
-
-<img src="https://visitor-badge.laobi.icu/badge?page_id=tiosamu.tiosamu&left_color=black&right_color=darkgreen&left_text=INVASORES%20DETECTADOS" alt="Invaders detected" />
-
-</div>
-
----
-
 ### 👾 Commit Invaders
 
 <div align="center">
@@ -61,7 +51,19 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tiosamu/tiosamu/output/commit-invaders-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tiosamu/tiosamu/output/commit-invaders.svg" />
-  <img src="https://raw.githubusercontent.com/tiosamu/tiosamu/output/commit-invaders-dark.svg" alt="Space Invaders animation based on Samurai's GitHub contributions" width="100%" />
+  <img src="https://raw.githubusercontent.com/tiosamu/tiosamu/output/commit-invaders-dark.svg" alt="Space Invaders animation based on Samurai's GitHub contributions" width="850" />
 </picture>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="./assets/cache/mask.gif" height="160" alt="Masked hacker animation" />
+
+<p>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=tiosamu.tiosamu&left_color=black&right_color=darkgreen&left_text=INVASORES%20DETECTADOS" alt="Invaders detected" />
+</p>
 
 </div>

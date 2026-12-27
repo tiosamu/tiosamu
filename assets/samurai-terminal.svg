@@ -1,29 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="224" viewBox="0 0 850 224" role="img" aria-labelledby="title desc">
-<title id="title">Samurai OS 4.0 terminal</title>
-<desc id="desc">Animated profile terminal: Samurai, software engineer and creative developer. Interests: Unity, C#, Python, cybersecurity, design and hardware.</desc>
-<defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#0c0e19"/><stop offset="1" stop-color="#160d23"/></linearGradient><clipPath id="screen"><rect x="1" y="1" width="848" height="222" rx="13"/></clipPath></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="270" viewBox="0 0 850 270" role="img" aria-labelledby="title desc">
+<title id="title">Samurai OS 4.0 — Command Prompt</title>
+<desc id="desc">Simulated Windows-style command prompt with animated typing. Samurai, software engineer and creative developer. Interests: Unity, C#, Python, cybersecurity, design and hardware. Ideas are bulletproof.</desc>
+<defs>
+ <linearGradient id="case" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0d16"/><stop offset="1" stop-color="#100b1a"/></linearGradient>
+ <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2b1a40"/><stop offset="1" stop-color="#171320"/></linearGradient>
+ <clipPath id="frame"><rect width="850" height="270" rx="12"/></clipPath>
+ <clipPath id="cmd1" clipPathUnits="userSpaceOnUse"><rect class="reveal1" x="0" y="-17" width="54" height="22"/></clipPath>
+ <clipPath id="cmd2" clipPathUnits="userSpaceOnUse"><rect class="reveal2" x="0" y="-17" width="144" height="22"/></clipPath>
+ <clipPath id="cmd3" clipPathUnits="userSpaceOnUse"><rect class="reveal3" x="0" y="-17" width="126" height="22"/></clipPath>
+</defs>
 <style>
-.line{animation:boot .5s ease-out both}
-.l2{animation-delay:.12s}.l3{animation-delay:.24s}.l4{animation-delay:.36s}.l5{animation-delay:.48s}.l6{animation-delay:.60s}
-.cursor{animation:blink 1.25s steps(2,start) infinite}
-.scan{animation:sweep 8s linear infinite}
-@keyframes boot{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
-@keyframes sweep{from{transform:translateY(-30px)}to{transform:translateY(230px)}}
-@media(prefers-reduced-motion:reduce){.line,.cursor,.scan{animation:none}.scan{opacity:0}}
+.reveal1{transform-box:fill-box;transform-origin:0% 50%;animation:reveal1 16s steps(6,end) infinite}@keyframes reveal1{0%,3%{transform:scaleX(0)}10%,100%{transform:scaleX(1)}}
+.move1{animation:move1 16s steps(6,end) infinite}@keyframes move1{0%,3%{transform:translateX(0)}10%,100%{transform:translateX(54px)}}
+.caret1{opacity:0;animation:caret1 16s step-end infinite}@keyframes caret1{0%{opacity:1}13%,100%{opacity:0}}
+.out1{animation:out1 16s step-end infinite}@keyframes out1{0%{opacity:0}13%{opacity:1}100%{opacity:1}}
+.reveal2{transform-box:fill-box;transform-origin:0% 50%;animation:reveal2 16s steps(16,end) infinite}@keyframes reveal2{0%,20%{transform:scaleX(0)}32%,100%{transform:scaleX(1)}}
+.move2{animation:move2 16s steps(16,end) infinite}@keyframes move2{0%,20%{transform:translateX(0)}32%,100%{transform:translateX(144px)}}
+.caret2{opacity:0;animation:caret2 16s step-end infinite}@keyframes caret2{0%{opacity:0}19%{opacity:1}35%,100%{opacity:0}}
+.stage2{animation:stage2 16s step-end infinite}@keyframes stage2{0%{opacity:0}19%{opacity:1}100%{opacity:1}}
+.out2{animation:out2 16s step-end infinite}@keyframes out2{0%{opacity:0}35%{opacity:1}100%{opacity:1}}
+.out3{animation:out3 16s step-end infinite}@keyframes out3{0%{opacity:0}37%{opacity:1}100%{opacity:1}}
+.reveal3{transform-box:fill-box;transform-origin:0% 50%;animation:reveal3 16s steps(14,end) infinite}@keyframes reveal3{0%,44%{transform:scaleX(0)}56%,100%{transform:scaleX(1)}}
+.move3{animation:move3 16s steps(14,end) infinite}@keyframes move3{0%,44%{transform:translateX(0)}56%,100%{transform:translateX(126px)}}
+.caret3{opacity:0;animation:caret3 16s step-end infinite}@keyframes caret3{0%{opacity:0}43%{opacity:1}59%,100%{opacity:0}}
+.stage3{animation:stage3 16s step-end infinite}@keyframes stage3{0%{opacity:0}43%{opacity:1}100%{opacity:1}}
+.out4{animation:out4 16s step-end infinite}@keyframes out4{0%{opacity:0}59%{opacity:1}100%{opacity:1}}
+.idle{animation:idle 16s step-end infinite}@keyframes idle{0%{opacity:0}65%{opacity:1}100%{opacity:1}}
+.blink{animation:blink 1.15s step-end infinite}
+@keyframes blink{0%,100%{opacity:1}55%{opacity:0}}
+.indicator{animation:signal 2.5s ease-in-out infinite}
+@keyframes signal{0%,100%{opacity:.45}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect width="850" height="224" rx="14" fill="url(#panel)"/>
-<g clip-path="url(#screen)"><rect class="scan" x="1" y="1" width="848" height="17" fill="#c893ff" opacity=".035"/></g>
-<rect x="1" y="1" width="848" height="222" rx="13" fill="none" stroke="#663d8b" stroke-width="1.5"/>
-<path d="M1 36H849" stroke="#39264e"/>
-<circle cx="20" cy="18" r="4.5" fill="#ff6b78"/><circle cx="34" cy="18" r="4.5" fill="#efc16e"/><circle cx="48" cy="18" r="4.5" fill="#58d9a2"/>
-<g font-family="monospace" font-size="12"><text x="70" y="22" fill="#d1b6e7">samurai@github: ~/SAMURAI_OS</text><text x="826" y="22" text-anchor="end" fill="#7ddde5">v4.0</text></g>
-<g font-family="monospace" font-size="15">
-  <text class="line" x="26" y="58" fill="#c78cff">SAMURAI OS <tspan fill="#9483a6">// CYBER CITY</tspan></text>
-  <text class="line l2" x="26" y="85" fill="#7ee8be">$ whoami</text>
-  <text class="line l3" x="44" y="105" fill="#efecf6">Samurai — Software Engineer | Creative Developer</text>
-  <text class="line l4" x="26" y="132" fill="#7ee8be">$ cat interests.txt</text>
-  <text class="line l5" x="44" y="152" fill="#efecf6">Unity · C# · Python · Cybersecurity · Design · Hardware</text>
-  <g class="line l6"><text x="26" y="179" fill="#7ee8be">$ systemctl status creativity</text><text x="44" y="200" fill="#c78cff">● active (running) — ideas are bulletproof</text><rect class="cursor" x="435" y="188" width="8" height="13" fill="#c78cff" opacity=".9"/></g>
+<g clip-path="url(#frame)">
+ <rect width="850" height="270" fill="url(#case)"/>
+ <rect width="850" height="35" fill="url(#bar)"/>
+ <path d="M0 35H850" stroke="#573776" stroke-width="1"/>
+ <rect x="13" y="8" width="22" height="19" rx="4" fill="#110e19" stroke="#7750a1" stroke-width=".8"/>
+ <path d="m18 13 4 4-4 4m6 0h5" fill="none" stroke="#c99aff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="44" y="22" font-family="monospace" font-size="12.5" fill="#e4d2f5">Command Prompt — Samurai OS</text>
+ <g fill="none" stroke="#b6a1cb" stroke-width="1.2" stroke-linecap="round">
+  <path d="M739 18h10"/><rect x="775" y="13" width="10" height="10" rx="1"/>
+  <path d="m813 13 10 10m0-10-10 10"/>
+ </g>
+ <g font-family="monospace" font-size="15">
+  <text x="26" y="58" fill="#a99abb">Samurai OS [Version 4.0] — CYBER CITY</text>
+  <circle class="indicator" cx="818" cy="53" r="3" fill="#c593fe"/>
+  <g><text x="26" y="88" fill="#bfa1ee" textLength="153" lengthAdjust="spacingAndGlyphs">C:\Users\Samurai&gt;</text><g transform="translate(179 88)"><g clip-path="url(#cmd1)"><text x="0" y="0" fill="#f7eefc" textLength="54" lengthAdjust="spacingAndGlyphs">whoami</text></g><g class="caret1"><g class="move1"><rect class="blink" x="0" y="-13" width="8" height="16" rx="1" fill="#c89aff"/></g></g></g></g>
+  <text class="out1" x="26" y="107" fill="#dbcde8" textLength="63" lengthAdjust="spacingAndGlyphs">samurai</text>
+  <g class="stage2"><text x="26" y="137" fill="#bfa1ee" textLength="153" lengthAdjust="spacingAndGlyphs">C:\Users\Samurai&gt;</text><g transform="translate(179 137)"><g clip-path="url(#cmd2)"><text x="0" y="0" fill="#f7eefc" textLength="144" lengthAdjust="spacingAndGlyphs">type profile.txt</text></g><g class="caret2"><g class="move2"><rect class="blink" x="0" y="-13" width="8" height="16" rx="1" fill="#c89aff"/></g></g></g></g>
+  <text class="out2" x="26" y="156" fill="#dbcde8" textLength="342" lengthAdjust="spacingAndGlyphs">Software Engineer | Creative Developer</text>
+  <text class="out3" x="26" y="174" fill="#dbcde8" textLength="495" lengthAdjust="spacingAndGlyphs">Unity · C# · Python · Cybersecurity · Design · Hardware</text>
+  <g class="stage3"><text x="26" y="204" fill="#bfa1ee" textLength="153" lengthAdjust="spacingAndGlyphs">C:\Users\Samurai&gt;</text><g transform="translate(179 204)"><g clip-path="url(#cmd3)"><text x="0" y="0" fill="#f7eefc" textLength="126" lengthAdjust="spacingAndGlyphs">echo %MISSION%</text></g><g class="caret3"><g class="move3"><rect class="blink" x="0" y="-13" width="8" height="16" rx="1" fill="#c89aff"/></g></g></g></g>
+  <text class="out4" x="26" y="223" fill="#dbcde8" textLength="198" lengthAdjust="spacingAndGlyphs">Ideas are bulletproof.</text>
+  <g class="idle"><text x="26" y="251" fill="#bfa1ee" textLength="153" lengthAdjust="spacingAndGlyphs">C:\Users\Samurai&gt;</text><rect class="blink" x="179" y="238" width="8" height="16" rx="1" fill="#c89aff"/></g>
+ </g>
 </g>
+<rect x=".8" y=".8" width="848.4" height="268.4" rx="11" fill="none" stroke="#623985" stroke-width="1.6"/>
 </svg>
